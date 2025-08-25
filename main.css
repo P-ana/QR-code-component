@@ -25,7 +25,7 @@ body{
 }
 
 .qr{
-    background-image: url('./images/image-qr-code.png');
+    background-image: url('./qr-code-component-main/images/image-qr-code.png');
     width: 250px;
     height: 250px;
     background-size: contain;
