@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Alice&family=Archivo+Black&family=Archivo+Narrow:ital,wght@0,400..700;1,400..700&family=Archivo:ital,wght@0,100..900;1,100..900&family=Caveat&family=Cinzel+Decorative:wght@400;700;900&family=Comfortaa:wght@300..700&family=Didact+Gothic&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Julius+Sans+One&family=League+Gothic&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Play:wght@400;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sofia+Sans+Semi+Condensed:ital,wght@0,1..1000;1,1..1000&display=swap');
+
+body{
+    font-size: 1rem;
+    text-align: center;
+    background-color:hsl(212, 45%, 89%);
+    font-family: "Outfit", sans-serif;
+    font-weight: 400;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.container{
+    background-color: hsl(0, 0%, 100%);
+    width: 250px;
+    height: 400px;
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+}
+
+.qr{
+    background-image: url('./images/image-qr-code.png');
+    width: 250px;
+    height: 250px;
+    background-size: contain;
+    background-position: center;
+    border-radius: 10px;
+    
+}
+
+.text p {
+    color: hsl(216, 15%, 48%);
+}
+
+.text h2{
+    font-weight: 700;
+    color: hsl(218, 44%, 22%);
+}
+
+@media (max-width:400px){
+    .container{
+       max-width: 250px;
+       margin: 0 auto;
+    }
+    .qr{
+        width: 100%;
+  
+    }
+}
